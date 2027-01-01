@@ -16,7 +16,7 @@
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=fathul-dbo&starting_year=2026&theme=tokyonight&hide_border=true&background=0D1117&ring=8B7CFF&fire=00C9FF&currStreakLabel=00C9FF" />
+<img width="70%" src="https://streak-stats.demolab.com?user=fathul-dbo&starting_year=2027&theme=tokyonight&hide_border=true&background=0D1117&ring=8B7CFF&fire=00C9FF&currStreakLabel=00C9FF" />
 
 </div>
 
